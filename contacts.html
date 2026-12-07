@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Motionary</title>
+  <meta name="description" content="Контакты Motionary: почта, телефон и поддержка.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Onest:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="header__logo" href="index.html" aria-label="Motionary, на главную">
+      <img src="images/logo.png" alt="" width="40" height="40">
+    </a>
+    <nav class="menu" id="menu" aria-label="Основное меню">
+      <a href="program.html">Программа</a>
+      <a href="index.html#works">Работы студентов</a>
+      <a href="index.html#teachers">Преподаватели</a>
+      <a href="index.html#pricing">Тарифы</a>
+      <a href="index.html#ai">Нейросети</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--dark" href="index.html#apply">Записаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="section">
+    <a class="back-link" href="index.html">← На главную</a>
+    <h1 class="page-title">Контакты</h1>
+    <p class="page-lead">Напишите или позвоните, если остались вопросы по курсу, тарифам или оплате.</p>
+    <div class="contact-list">
+      <div class="card"><h3>Почта</h3><p><a href="mailto:hello@motionary.ru">hello@motionary.ru</a></p></div>
+      <div class="card"><h3>Телефон</h3><p><a href="tel:+74957888117">+7 495 788 81 17</a></p><p>Звонки по России бесплатные</p></div>
+      <div class="card"><h3>Поддержка</h3><p>Отвечаем на письма в течение 1 рабочего дня.</p></div>
+    </div>
+    <h2>Не нашли ответ?</h2>
+    <p class="page-lead">Загляните в частые вопросы на главной странице или сразу оставьте заявку, мы свяжемся с вами и расскажем о следующем шаге.</p>
+    <div class="page-cta">
+      <a class="btn btn--lime" href="index.html#apply">Оставить заявку</a>
+      <a class="btn btn--dark" href="index.html#faq">Частые вопросы</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__col footer__col--main">
+      <img src="images/logo.png" alt="Motionary" width="40" height="40">
+      <a class="footer__mail" href="mailto:hello@motionary.ru">hello@motionary.ru</a>
+      <p class="footer__phone"><a href="tel:+74957888117">+7 495 788 81 17</a></p>
+      <p class="footer__note">Звонки по России бесплатные</p>
+    </div>
+    <div class="footer__col">
+      <h4>Навигация</h4>
+      <a href="program.html">Программа</a>
+      <a href="index.html#works">Работы студентов</a>
+      <a href="index.html#teachers">Преподаватели</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#reviews">Отзывы</a>
+      <a href="index.html#pricing">Тарифы</a>
+      <a href="index.html#ai">Нейросети</a>
+    </div>
+    <div class="footer__col">
+      <h4>О нас</h4>
+      <a href="contacts.html">Контакты</a>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Согласие на обработку персональных данных</a>
+      <a href="#">Документы</a>
+      <a href="#">Сведения об образовательной организации</a>
+      <a href="#">Лицензия</a>
+    </div>
+    <p class="footer__copy">© 2026. Motionary</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

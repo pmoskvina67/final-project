@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motionary — Motion-дизайнер с нуля: анимация + ИИ</title>
+  <meta name="description" content="Онлайн-курс motion-дизайна для новичков: анимация, 3D и нейросети. 4 месяца, 5 проектов в портфолио.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Onest:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="header__logo" href="index.html" aria-label="Motionary, на главную">
+      <img src="images/logo.png" alt="" width="40" height="40">
+    </a>
+    <nav class="menu" id="menu" aria-label="Основное меню">
+      <a href="program.html">Программа</a>
+      <a href="#works">Работы студентов</a>
+      <a href="#teachers">Преподаватели</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#ai">Нейросети</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--dark" href="#apply">Записаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Обложка -->
+    <section class="section hero-wrap">
+      <div class="hero">
+        <div class="hero__text">
+          <ul class="chips">
+            <li>4 месяца</li>
+            <li>Онлайн</li>
+            <li>5 проектов в портфолио</li>
+          </ul>
+          <h1>Motion-дизайнер с&nbsp;нуля: анимация + ИИ</h1>
+          <p class="hero__lead">Научитесь анимировать графику и работать с нейросетями. Подойдёт новичкам, опыт не нужен.</p>
+          <div class="hero__buttons">
+            <a class="btn btn--lime" href="#apply">Записаться на курс</a>
+            <a class="btn btn--white" href="#works">Посмотреть работы студентов</a>
+          </div>
+          <p class="hero__start">Старт курса — 20 сентября</p>
+        </div>
+        <div class="hero__image" aria-hidden="true">
+          <img src="images/hero-blob.png" alt="">
+        </div>
+      </div>
+      <div class="grid grid--3">
+        <div class="card"><h3>Практика</h3><p>Проекты вместо теории</p></div>
+        <div class="card"><h3>ИИ-инструменты</h3><p>Ускоряют работу</p></div>
+        <div class="card"><h3>Портфолио</h3><p>5 работ к концу курса</p></div>
+      </div>
+    </section>
+
+    <!-- 2. Почему motion -->
+    <section class="section" id="why">
+      <h2>Почему стоит выбрать <span class="pill">motion-дизайн?</span></h2>
+      <div class="grid grid--4">
+        <div class="card stat"><p class="stat__num">130 000 ₽</p><p>Средняя зарплата Middle-дизайнера по РФ</p></div>
+        <div class="card stat"><p class="stat__num">68%</p><p>Компаний используют анимацию в брендинге</p></div>
+        <div class="card stat"><p class="stat__num">2×</p><p>Быстрее растёт спрос на motion-специалистов</p></div>
+        <div class="card stat"><p class="stat__num">5 мес.</p><p>Средний срок поиска работы выпускника</p></div>
+      </div>
+    </section>
+
+    <!-- 3. Нейросети и инструменты -->
+    <section class="section" id="ai">
+      <h2>Обучимся лучшим нейросетям и инструментам</h2>
+      <div class="ai-grid">
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-perplexity.png" alt=""></span><h3>Perplexity</h3><p>Идеи и референсы</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-runway.png" alt=""></span><h3>Runway</h3><p>Идеи и референсы</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-nano-banana.png" alt=""></span><h3>Nano Banana</h3><p>Идеи и референсы</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-kling.png" alt=""></span><h3>Kling AI</h3><p>Идеи и референсы</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-midjourney.png" alt=""></span><h3>Midjourney</h3><p>Идеи и референсы</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-suno.png" alt=""></span><h3>Suno</h3><p>Генерация музыки</p></div>
+        <div class="card ai"><span class="ai__icon"><img src="images/ai-elevenlabs.png" alt=""></span><h3>ElevenLabs</h3><p>Озвучка и звук</p></div>
+      </div>
+      <ul class="tools">
+        <li>After Effects <img src="images/tool-ae.png" alt=""></li>
+        <li>Adobe Premiere Pro <img src="images/tool-pr.png" alt=""></li>
+        <li>Maxon Cinema 4D <img src="images/tool-c4d.png" alt=""></li>
+        <li>Adobe Illustrator <img src="images/tool-ai.png" alt=""></li>
+      </ul>
+    </section>
+
+    <!-- 4. Программа -->
+    <section class="section" id="program">
+      <div class="section__head">
+        <h2>Программа курса</h2>
+        <a class="link-pill" href="program.html">Смотреть полную программу <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="modules">
+        <article class="module">
+          <div class="module__side">
+            <span class="pill pill--small">1 модуль</span>
+            <ul>
+              <li>8ч практики и 4ч теории</li>
+              <li>6 уроков и 3 практических задания</li>
+              <li>Инструменты: Figma, Adobe Illustrator, ChatGPT</li>
+              <li>Результат: мудборд и серия графических постеров</li>
+            </ul>
+          </div>
+          <div class="card module__body">
+            <h3>Визуальная база</h3>
+            <ol>
+              <li>Введение в motion-дизайн</li>
+              <li>Композиция, цвет и типографика</li>
+              <li>Поиск идей и работа с референсами</li>
+              <li>Инструменты дизайнера</li>
+            </ol>
+            <p class="module__label">Практический результат</p>
+            <p class="module__result">Серия из трёх анимируемых постеров: визуальная концепция, цветовая палитра, типографика и подготовленные графические элементы.</p>
+          </div>
+        </article>
+        <article class="module">
+          <div class="module__side">
+            <span class="pill pill--small">2 модуль</span>
+            <ul>
+              <li>18ч практики и 6ч теории</li>
+              <li>10 уроков и 4 практических задания</li>
+              <li>Инструменты: After Effects, Cinema 4D, Premiere Pro</li>
+              <li>Результат: анимированный постер и короткий motion-ролик</li>
+            </ul>
+          </div>
+          <div class="card module__body">
+            <h3>Основы анимации</h3>
+            <ol>
+              <li>Принципы движения, тайминг и плавность</li>
+              <li>2D-анимация и кинетическая типографика в After Effects</li>
+              <li>Основы 3D в Cinema 4D</li>
+              <li>Монтаж, переходы и работа со звуком</li>
+            </ol>
+            <p class="module__label">Практический результат</p>
+            <p class="module__result">Анимированный постер и короткий motion-ролик с типографикой, графическими переходами, звуком и базовыми 3D-элементами.</p>
+          </div>
+        </article>
+        <article class="module">
+          <div class="module__side">
+            <span class="pill pill--small">3 модуль</span>
+            <ul>
+              <li>12ч практики и 4ч теории</li>
+              <li>8 уроков и 3 практических задания</li>
+              <li>Инструменты: Midjourney, Nano Banana, Runway, Kling AI, Suno, ElevenLabs</li>
+              <li>Результат: AI-motion-ролик с визуалом, анимацией и звуком</li>
+            </ul>
+          </div>
+          <div class="card module__body">
+            <h3>Интеграция ИИ в работе</h3>
+            <ol>
+              <li>Генерация визуалов в Midjourney и Nano Banana</li>
+              <li>Создание видео в Runway и Kling AI</li>
+              <li>Генерация музыки и озвучки в Suno и ElevenLabs</li>
+              <li>Интеграция AI в анимацию и монтаж</li>
+            </ol>
+            <p class="module__label">Практический результат</p>
+            <p class="module__result">Короткий AI-motion-ролик: от собственной концепции и сгенерированных визуалов до анимации, монтажа и звукового оформления.</p>
+          </div>
+        </article>
+        <article class="module">
+          <div class="module__side">
+            <span class="pill pill--small">4 модуль</span>
+            <ul>
+              <li>15ч практики и 3ч теории</li>
+              <li>5 уроков и 1 итоговый проект</li>
+              <li>Инструменты: After Effects, Premiere Pro, Figma, AI-сервисы на выбор</li>
+              <li>Результат: готовый ролик и оформленный кейс для портфолио</li>
+            </ul>
+          </div>
+          <div class="card module__body">
+            <h3>Проект и портфолио</h3>
+            <ol>
+              <li>Разработка концепции и раскадровки</li>
+              <li>Создание собственного motion-проекта</li>
+              <li>Финальный монтаж, звук и цветокоррекция</li>
+              <li>Оформление кейса для Behance или личного портфолио</li>
+            </ol>
+            <p class="module__label">Практический результат</p>
+            <p class="module__result">Готовый motion-проект с оформленным кейсом для портфолио, финальным видео и презентацией творческого процесса.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Работы студентов -->
+    <section class="section section--wide" id="works">
+      <h2>Что делают выпускники</h2>
+      <div class="works">
+        <div class="works__item"><img src="images/work-1.jpg" alt="Работа студента 1"></div>
+        <div class="works__item"><img src="images/work-2.jpg" alt="Работа студента 2"></div>
+        <div class="works__item"><img src="images/work-3.jpg" alt="Работа студента 3"></div>
+      </div>
+    </section>
+
+    <!-- 6. Преподаватели -->
+    <section class="section" id="teachers">
+      <h2>Кто вас учит</h2>
+      <ul class="teachers">
+        <li><div class="teachers__photo"><img src="images/teacher-1.jpg" alt="Артём Власов"></div><h3>Артём Власов</h3><p>Motion Designer · 7 лет опыта</p></li>
+        <li><div class="teachers__photo"><img src="images/teacher-2.jpg" alt="Алина Морозова"></div><h3>Алина Морозова</h3><p>Art Director · 8 лет опыта</p></li>
+        <li><div class="teachers__photo"><img src="images/teacher-3.jpg" alt="Виктория Лебедева"></div><h3>Виктория Лебедева</h3><p>3D Motion Designer · 5 лет опыта</p></li>
+        <li><div class="teachers__photo"><img src="images/teacher-4.jpg" alt="Марк Соколов"></div><h3>Марк Соколов</h3><p>AI Motion Artist · 4 года опыта</p></li>
+        <li><div class="teachers__photo"><img src="images/teacher-5.jpg" alt="Даниил Орлов"></div><h3>Даниил Орлов</h3><p>Video Editor · 6 лет опыта</p></li>
+      </ul>
+    </section>
+
+    <!-- 9. Отзывы -->
+    <section class="section" id="reviews">
+      <h2>Выпускники, которые пришли <span class="pill">без опыта</span></h2>
+      <div class="reviews">
+        <blockquote class="card review">
+          <p>Пришла вообще без опыта, а в итоге собрала первые анимированные постеры и поняла, как работать с таймингом. Раньше движение казалось чем-то сложным, теперь хочется пробовать больше!</p>
+          <footer>Полина Смирнова</footer>
+        </blockquote>
+        <blockquote class="card review">
+          <p>Нейросети стали для меня самым неожиданным открытием. Научилась создавать визуалы, анимировать их и собирать из отдельных кадров полноценный ролик.</p>
+          <footer>Анастасия Белова</footer>
+        </blockquote>
+        <blockquote class="card review">
+          <p>Больше всего понравилось, что теория сразу закрепляется практикой. Сделал рекламный ролик для вымышленного бренда и наконец понял, как собрать работу в цельный проект.</p>
+          <footer>Максим Крылов</footer>
+        </blockquote>
+        <blockquote class="card review">
+          <p>До курса пробовал анимацию по видеоурокам, но постоянно бросал на середине. Здесь помогла структура: от простых форм до полноценного 3D-ролика. Теперь есть работа, которую не стыдно показать.</p>
+          <footer>Илья Соколов</footer>
+        </blockquote>
+        <blockquote class="card review">
+          <p>Я пришла за новым навыком, а в итоге втянулась в сам процесс. Особенно понравились работа с типографикой и разборы проектов. Стала лучше понимать, почему одна анимация выглядит профессионально, а другая — нет.</p>
+          <footer>Дарья Волкова</footer>
+        </blockquote>
+        <blockquote class="card review">
+          <p>Курс помог перестать просто копировать референсы и начать думать над собственной идеей. В итоге собрал первый кейс с концепцией, анимацией и звуком. Теперь хочу развиваться в рекламном motion.</p>
+          <footer>Егор Миронов</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 10. Тарифы -->
+    <section class="section" id="pricing">
+      <h2>Выберите формат</h2>
+      <div class="plans">
+        <article class="plan">
+          <span class="plan__tag">Для самостоятельного старта</span>
+          <h3>Базовый</h3>
+          <p class="plan__price">19 900 ₽</p>
+          <p class="plan__meta">Видеоуроки · Практика · Доступ 6 месяцев</p>
+          <ul>
+            <li>4 модуля обучения</li>
+            <li>Все уроки в записи</li>
+            <li>Практические задания</li>
+            <li>Итоговый проект для портфолио</li>
+          </ul>
+          <a class="btn btn--dark btn--full" href="#apply">Оставить заявку</a>
+        </article>
+        <article class="plan plan--lime">
+          <span class="plan__tag plan__tag--light">Выбирают чаще</span>
+          <h3>С наставником</h3>
+          <p class="plan__price">34 900 ₽</p>
+          <p class="plan__meta">Всё из тарифа Базовый · Проверка работ · Обратная связь</p>
+          <ul>
+            <li>4 модуля обучения</li>
+            <li>Персональный разбор заданий</li>
+            <li>Рекомендации по улучшению анимации</li>
+            <li>Помощь с итоговым проектом</li>
+            <li>Доступ на 12 месяцев</li>
+          </ul>
+          <a class="btn btn--dark btn--full" href="#apply">Оставить заявку</a>
+        </article>
+        <article class="plan">
+          <span class="plan__tag">Для индивидуального роста</span>
+          <h3>Индивидуальный</h3>
+          <p class="plan__price">59 900 ₽</p>
+          <p class="plan__meta">Личный план · Созвоны · Развитие портфолио</p>
+          <ul>
+            <li>Всё из тарифа с наставником</li>
+            <li>Индивидуальный план обучения</li>
+            <li>4 личные встречи с экспертом</li>
+            <li>Разбор портфолио и итогового проекта</li>
+            <li>Рекомендации по развитию в профессии</li>
+          </ul>
+          <a class="btn btn--dark btn--full" href="#apply">Оставить заявку</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="section" id="faq">
+      <h2>Частые вопросы</h2>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Подойдёт ли курс новичкам?</summary>
+          <p>Да! Курс рассчитан на начинающих и не требует предварительного опыта в motion-дизайне. Ты освоишь основы визуальной композиции, научишься работать с анимацией и постепенно перейдёшь к созданию собственных проектов.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Какие программы и нейросети мы будем изучать?</summary>
+          <p>Ты познакомишься с Adobe After Effects, Premiere Pro и Cinema 4D, а также освоишь AI-инструменты для генерации изображений, видео и звука. Научишься выбирать подходящие инструменты под конкретную задачу и интегрировать их в рабочий процесс.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Нужен ли мощный компьютер?</summary>
+          <p>Для комфортного обучения понадобится компьютер, который поддерживает работу с программами для анимации и видеомонтажа. Перед началом курса рекомендуем проверить системные требования используемого ПО. Часть AI-инструментов доступна через браузер.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Сколько времени нужно уделять обучению?</summary>
+          <p>Рекомендуем выделять около 6–8 часов в неделю на просмотр уроков и выполнение практических заданий. Ты сможешь самостоятельно планировать занятия и возвращаться к материалам, если захочешь повторить сложную тему.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Как долго будет доступен материал?</summary>
+          <p>В базовом тарифе доступ к урокам сохраняется на 6 месяцев, а в тарифе с наставником — на 12 месяцев. В течение этого времени ты сможешь пересматривать уроки и повторять практические задания в удобном темпе.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Можно ли вернуть деньги?</summary>
+          <p>Если после покупки ты поймёшь, что курс тебе не подходит, свяжись с нашей командой поддержки. Мы рассмотрим обращение и расскажем о возможных вариантах возврата в соответствии с условиями договора и применимым законодательством.</p>
+        </details>
+      </div>
+      <p class="faq__help">Если вы не нашли ответ на свой вопрос, обратитесь в <a href="contacts.html">поддержку</a></p>
+    </section>
+
+    <!-- 12. Форма -->
+    <section class="section final" id="apply">
+      <h2 class="final__title">Начните учиться motion-дизайну уже сейчас</h2>
+      <form class="form card" id="apply-form" novalidate>
+        <h3>Оставить заявку</h3>
+        <label for="f-name">Имя</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+        <label for="f-phone">Номер телефона</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="f-email">Почта</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+        <label for="f-plan">Желаемый тариф</label>
+        <select id="f-plan" name="plan">
+          <option>Базовый</option>
+          <option selected>С наставником</option>
+          <option>Индивидуальный</option>
+        </select>
+        <label class="check"><input type="checkbox" required> Согласен(-на) на обработку персональных данных.</label>
+        <p class="form__error" id="form-error" role="alert" hidden>Заполните имя, телефон, почту и поставьте галочку согласия.</p>
+        <button class="btn btn--dark btn--full" type="submit">Записаться</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__col footer__col--main">
+      <img src="images/logo.png" alt="Motionary" width="40" height="40">
+      <a class="footer__mail" href="mailto:hello@motionary.ru">hello@motionary.ru</a>
+      <p class="footer__phone"><a href="tel:+74957888117">+7 495 788 81 17</a></p>
+      <p class="footer__note">Звонки по России бесплатные</p>
+    </div>
+    <div class="footer__col">
+      <h4>Навигация</h4>
+      <a href="program.html">Программа</a>
+      <a href="#works">Работы студентов</a>
+      <a href="#teachers">Преподаватели</a>
+      <a href="#faq">FAQ</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#ai">Нейросети</a>
+    </div>
+    <div class="footer__col">
+      <h4>О нас</h4>
+      <a href="contacts.html">Контакты</a>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Согласие на обработку персональных данных</a>
+      <a href="#">Документы</a>
+      <a href="#">Сведения об образовательной организации</a>
+      <a href="#">Лицензия</a>
+    </div>
+    <p class="footer__copy">© 2026. Motionary</p>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__box">
+      <button class="modal__close" id="modal-close" aria-label="Закрыть">×</button>
+      <h3 id="modal-title">Отправлено!</h3>
+      <p>Заявка отправлена! Мы свяжемся с вами в течение 1 рабочего дня и расскажем о следующем шаге.</p>
+      <button class="btn btn--dark btn--full" id="modal-ok" type="button">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
